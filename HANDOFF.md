@@ -33,5 +33,5 @@ Previous state (V1/V2, Vault V2, Privy): [docs/archive/handoff-through-2026-12-0
 
 ## Notes
 
-- Project `CLAUDE.md` still says local path / keys at `D:\Files\Claude\`; real root is `C:\Users\hieu\Code` (PC). Not fixed.
+- Project `CLAUDE.md` still says local path / keys at `D:\Files\Claude\`; real root is `D:\Codes`. Not fixed.
 - Hieu chats in Vietnamese during this rebuild Q&A, one question at a time.
