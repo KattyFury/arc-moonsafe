@@ -9,6 +9,8 @@ Previous state (V1/V2, Vault V2, Privy): [docs/archive/handoff-through-2026-12-0
 2. Write the rebuild spec + update `docs/CORE.md` (sections 2, 3, 7 change: no vault, declared fund) for Hieu to approve.
 3. Only after approval: Arc Studio scaffolds the app (costs credits, ask first), pull into this repo over the old code.
 
+Model scan for the rebuild's agent (2026-12-15): [docs/evals/model-scan-2026-12-15](docs/evals/model-scan-2026-12-15/README.md). No model change made.
+
 ## Rebuild decisions (Hieu, 2026-12-08/09)
 
 - **Keep:** chat agent (Claude Haiku, 20 msgs/day); path per CORE section 11; sinking funds, lessons, knowledge page; 5-tab Figma UI; all CORE agent rules, 4 buckets, age split, crypto max 50% of rest, high-interest debt first, no investing talk until fund full, English-only app, 18+.
