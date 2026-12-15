@@ -9,7 +9,9 @@ Previous state (V1/V2, Vault V2, Privy): [docs/archive/handoff-through-2026-12-0
 2. Write the rebuild spec + update `docs/CORE.md` (sections 2, 3, 7 change: no vault, declared fund) for Hieu to approve.
 3. Only after approval: Arc Studio scaffolds the app (costs credits, ask first), pull into this repo over the old code.
 
-Model scan for the rebuild's agent (2026-12-15): [docs/evals/model-scan-2026-12-15](docs/evals/model-scan-2026-12-15/README.md). No model change made.
+**Agent model for the rebuild (2026-12-15): `gpt-5.6-luna` looks good to Hieu.** Scan: [docs/evals/model-scan-2026-12-15](docs/evals/model-scan-2026-12-15/README.md), 39/39, 4.8 s, $0.22 per 1,000 short replies on the MOI gateway. This would replace Claude Haiku (CORE section 12); CORE and app code not changed yet.
+
+Before building on it: retest multi-turn with the full rebuild rules; decide where to call it (MOI keys expire weekly, so not for the live app; OpenAI direct price and data terms not checked); Latch decision assumed Claude.
 
 ## Rebuild decisions (Hieu, 2026-12-08/09)
 
